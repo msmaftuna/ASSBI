@@ -1,6 +1,6 @@
 # ASSBI — AI-Powered Smart Surveillance & Business Intelligence
 
-A working prototype for **Unit 12: Business Intelligence**. It turns a
+A working prototype for **Business Intelligence**. It turns a
 public-space camera feed into business intelligence: it detects people and
 vehicles with **YOLO11**, tracks them with **BoT-SORT**, counts crowds, assigns
 them to monitoring **zones**, flags **anomalies**, **forecasts** short-term
